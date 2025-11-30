@@ -1,0 +1,70 @@
+
+body { font-family: arial;
+       font-size: 20px;
+      color: white;
+     background: black; }
+#cajaClick {
+    width: 150px;
+    height: 150px;
+    background: lightblue;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+    transition:0.3s;
+}
+#banner { width: 400px; position: relative; margin-top: 20px; }
+#banner img { width: 100%; }
+#titulo{
+    color: lightgreen;
+}
+.part_titulo{
+    margin: 0 auto;
+    width: 250px;
+    border: 1px solid lightgreen;
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-color: green;
+    box-shadow: 10px 10px  10px green;
+    text-shadow: 3px 5px 10px lightgreen;  
+}
+.subtitulos{
+     text-shadow: -8px 5px 5px  green;
+     color:lightgreen;
+}
+input{
+     background: transparent;
+     color: lightgreen;
+    border-left: none;
+    border-bottom: none;
+    border-top: none;
+    border-right: none;
+    box-shadow: -10px 4px 5px lightgreen;
+    outline: none;
+    padding: 5px;
+}
+#prev{
+    background: transparent;
+    color: lightgreen;
+    border-width: 0 0 4px 3px; /* top right bottom left */
+    border-style: solid;
+    border-color: green;
+
+}
+#next{
+    background: transparent;
+    color: lightgreen;
+    border-width: 0 0 4px 3px; 
+    border-style: solid;
+    border-color: green;
+
+}
+#vivo{
+    color: lightgreen;
+}
+#coords{
+    color: lightgreen;
+}
+#cajaClick{
+    background: green; 
+}

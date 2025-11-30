@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Prototipo jQuery Eventos Visibles</title>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  
+  <div class="part_titulo">
+   <h1 id="titulo">Eventos jQuery VISIBLES</h1> 
+  </div>
+
+<h2 class="subtitulos">1. Evento CLICK (cambia color y tamaño)</h2>
+<div id="cajaClick">Haz clic aquí</div>
+
+<h2 class="subtitulos">2. Evento KEYUP (escribe y aparece en vivo)</h2>
+<input type="text"  placeholder="Escribe algo">
+
+<p id="vivo">Texto en vivo: <span id="salida"></span></p>
+<h2 class="subtitulos">3. Evento MOUSEMOVE (muestra coordenadas del mouse)</h2>
+<p id="coords">X: 0 - Y: 0</p>
+
+<h2 class="subtitulos">Banner Animado</h2>
+<div id="banner">
+  <img id="imgBanner" src="img1.jpg">
+  <button id="prev">Anterior</button>
+  <button id="next">Siguiente</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
